@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuidados en Casa - Adopta una Vida</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="beneficios.html">¿Por qué adoptar?</a></li>
+        <li><a href="guia.html">Guía y Requisitos</a></li>
+       <li><a href="cuidados.html">Cuidados en Casa</a></li>
+        <li><a href="lugares.html">Dónde Adoptar</a></li>
+        <li><a href="contacto.html">Contacto y Apoyo</a></li>
+    </ul>
+
+    <div id="hero">
+        <span class="etiqueta">Salud y Adaptación</span>
+        <h1>Cuidados en Casa</h1>
+        <p class="subtitulo">Todo sobre vacunas, alimentación y sus primeros días contigo para ayudarle a adaptarse con calma y seguridad.</p>
+    </div>
+
+    <h2 class="titulo-seccion">Pilares de cuidado</h2>
+    <div class="contenedor-tarjetas">
+        <div class="tarjeta">
+            <span class="etiqueta">Primeros días</span>
+            <h3>Adaptación tranquila</h3>
+            <p>Dale un espacio propio con su cama, agua fresca y poco ruido; evita forzarlo al inicio y respeta su ritmo.</p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="etiqueta">Prevención</span>
+            <h3>Vacunas y desparasitación</h3>
+            <p>Mantén al día su cartilla veterinaria, desparasitación interna y externa, y consulta sobre esterilización.</p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="etiqueta">Nutrición</span>
+            <h3>Alimentación y rutina</h3>
+            <p>Ofrece alimento adecuado para su edad y tamaño, con horarios estables, paseos diarios y agua limpia siempre disponible.</p>
+        </div>
+    </div>
+
+    <h2 class="titulo-seccion">Guía básica de rutinas</h2>
+    <div class="contenedor-tabla">
+        <table>
+            <thead>
+                <tr>
+                    <th>Aspecto</th>
+                    <th>Recomendación básica</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Primeros días en casa</td>
+                    <td>Zona de descanso fija, supervisión cercana y reglas claras desde el día uno.</td>
+                </tr>
+                <tr>
+                    <td>Salud veterinaria</td>
+                    <td>Revisión inicial, esquema de vacunas al día y control de pulgas/garrapatas.</td>
+                </tr>
+                <tr>
+                    <td>Ejercicio y estimulación</td>
+                    <td>Paseos diarios con correa, juegos y juguetes seguros para evitar ansiedad o aburrimiento.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="caja-js">
+        <h2>Estimador rápido de alimento diario</h2>
+        <p>Escribe el peso aproximado del perro o gato en kilogramos (ej. 10) para estimar una ración orientativa de croquetas al día:</p>
+        <input id="pesoMascota" type="number" value="10" min="1" step="0.5">
+        <input class="boton" type="button" value="Calcular ración" onclick="calcularRacion()">
+        <p id="resultadoRacion" class="resaltado"></p>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
