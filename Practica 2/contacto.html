@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto y Apoyo - Adopta una Vida</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="beneficios.html">¿Por qué adoptar?</a></li>
+        <li><a href="guia.html">Guía y Requisitos</a></li>
+        <li><a href="cuidados.html">Cuidados en Casa</a></li>
+        <li><a href="lugares.html">Dónde Adoptar</a></li>
+        <li><a href="contacto.html">Contacto y Apoyo</a></li>
+    </ul>
+
+    <div id="hero">
+        <span class="etiqueta">Participa</span>
+        <h1>Contacto y Apoyo</h1>
+        <p class="subtitulo">Únete como voluntario, ofrece un hogar temporal, apoya con insumos o envía tus dudas sobre adopción.</p>
+    </div>
+
+    <h2 class="titulo-seccion">Formas de ayudar</h2>
+    <div class="contenedor-tarjetas">
+        <div class="tarjeta">
+            <span class="etiqueta">Tiempo</span>
+            <h3>Voluntariado</h3>
+            <p>Apoya en difusión en redes, transporte a citas veterinarias, eventos de adopción o limpieza y paseo.</p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="etiqueta">Temporal</span>
+            <h3>Hogar Temporal</h3>
+            <p>Resguarda a un perro o gato de forma temporal mientras encuentra su familia definitiva.</p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="etiqueta">Insumos</span>
+            <h3>Donaciones y Difusión</h3>
+            <p>Dona croquetas, alimento húmedo, correas, productos de limpieza o comparte las publicaciones de adopción.</p>
+        </div>
+    </div>
+
+    <div class="caja-js">
+        <h2>Formulario de contacto y apoyo</h2>
+        <form onsubmit="enviarApoyo(event)">
+            <p>Tu nombre:</p>
+            <input id="nombreApoyo" type="text" placeholder="Escribe tu nombre">
+
+            <p>¿Cómo te gustaría apoyar o qué duda tienes?</p>
+            <select id="tipoApoyo">
+                <option value="Adoptar un perro o gato">Quiero adoptar un perro o gato</option>
+                <option value="Ser voluntario">Quiero ser voluntario</option>
+                <option value="Ser hogar temporal">Quiero ser hogar temporal</option>
+                <option value="Donar o resolver dudas">Quiero donar o resolver dudas</option>
+            </select>
+
+            <p>Mensaje o comentario:</p>
+            <input id="mensajeApoyo" type="text" placeholder="Escribe tu mensaje aquí">
+
+            <br><br>
+            <input class="boton" type="submit" value="Enviar mensaje">
+            <p id="resultadoApoyo" class="resaltado"></p>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

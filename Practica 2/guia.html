@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía y Requisitos - Adopta una Vida</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="beneficios.html">¿Por qué adoptar?</a></li>
+        <li><a href="guia.html">Guía y Requisitos</a></li>
+        <li><a href="cuidados.html">Cuidados en Casa</a></li>
+        <li><a href="lugares.html">Dónde Adoptar</a></li>
+        <li><a href="contacto.html">Contacto y Apoyo</a></li>
+    </ul>
+
+    <div id="hero">
+        <span class="etiqueta">Proceso de Adopción</span>
+        <h1>Guía y Requisitos</h1>
+        <p class="subtitulo">Conoce los pasos para adoptar de forma responsable y responde el test para evaluar si estás listo.</p>
+    </div>
+
+    <h2 class="titulo-seccion">Paso a paso y requisitos básicos</h2>
+    <div class="contenedor-tarjetas">
+        <div class="tarjeta">
+            <span class="etiqueta">Paso 1</span>
+            <h3>Revisa tu espacio y tiempo</h3>
+            <p>Asegúrate de contar con un lugar seguro, sombra, agua limpia y tiempo diario para paseos y convivencia.</p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="etiqueta">Paso 2</span>
+            <h3>Acuerdo familiar y presupuesto</h3>
+            <p>Todos en casa deben estar de acuerdo y contemplar alimento, vacunas, desparasitación e imprevistos médicos.</p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="etiqueta">Paso 3</span>
+            <h3>Entrevista y seguimiento</h3>
+            <p>Presenta identificación oficial, completa el cuestionario del refugio y acepta seguimiento responsable de adaptación.</p>
+        </div>
+    </div>
+
+    <!-- Test interactivo con JavaScript -->
+    <div class="caja-js">
+        <h2>Test: ¿Estás listo para adoptar?</h2>
+        <form>
+            <p>1. ¿Todos en tu hogar están de acuerdo con adoptar?</p>
+            <select id="preg1">
+                <option value="0">Aún no lo platicamos</option>
+                <option value="1">Algunos tienen dudas</option>
+                <option value="2">Sí, toda la familia está de acuerdo</option>
+            </select>
+
+            <p>2. ¿Cuentas con tiempo diario para paseos, juego y atención?</p>
+            <select id="preg2">
+                <option value="0">Casi no estoy en casa</option>
+                <option value="1">Solo en fines de semana</option>
+                <option value="2">Sí, todos los días</option>
+            </select>
+
+            <p>3. ¿Puedes cubrir alimento, vacunas y visitas al veterinario?</p>
+            <select id="preg3">
+                <option value="0">Por ahora no</option>
+                <option value="1">Con algo de esfuerzo</option>
+                <option value="2">Sí, cuento con presupuesto</option>
+            </select>
+
+            <br><br>
+            <input class="boton" type="button" value="Evaluar test" onclick="evaluarAdopcion()">
+            <p id="resultadoTest" class="resaltado"></p>
+        </form>
+    </div>  
+
+    <script src="script.js"></script>
+</body>
+</html>
